@@ -1,4 +1,4 @@
-An example [Svelte](https://svelte.dev/) application that shows how use the [ArcGIS API for JavaScript](https://developers.arcgis.com/javascript/) to load a map, and also includes Calcite Components and [Svelte SPA Router](https://github.com/ItalyPaleAle/svelte-spa-router). For a more basic setup, see the [repo README](https://github.com/gavinr/esri-svelte-example#esri-svelte-example).
+An example [Svelte](https://svelte.dev/) application that shows how use the [ArcGIS API for JavaScript](https://developers.arcgis.com/javascript/) to load a map, and also includes [Calcite Components](https://developers.arcgis.com/calcite-design-system/) and [Svelte SPA Router](https://github.com/ItalyPaleAle/svelte-spa-router). For a more basic setup, see the [repo README](https://github.com/gavinr/esri-svelte-example#esri-svelte-example).
 
 
 ## Prerequisites
