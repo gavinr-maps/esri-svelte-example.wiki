@@ -128,9 +128,10 @@ You can use github actions to automatically publish a public version of the appl
     base: ""
   })
   ```
-3. Commit and push.
-4. See the `Actions` tab in your GitHub repository to see the build status.
-5. Go to the `Settings > Pages` tab in your GitHub repository and enable GitHub Pages (Source: Branch: gh-pages).
+3. Add a blank file named `.nojekyll` in the `public` folder.
+4. Commit and push.
+5. See the `Actions` tab in your GitHub repository to see the build status.
+6. Go to the `Settings > Pages` tab in your GitHub repository and enable GitHub Pages (Source: Branch: gh-pages).
 
 
 ### Issues?
